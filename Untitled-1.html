@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura | Ropa Premium</title>
+    <meta name="description"
+        content="Descubre nuestra última colección de ropa urbana y elegante. Calidad premium y diseño exclusivo.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons (para el carrito) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+
+<body>
+
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">AURA.</a>
+            <ul class="nav-links">
+                <li><a href="#inicio" class="active">Inicio</a></li>
+                <li><a href="#coleccion">Colección</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button class="icon-btn cart-btn" aria-label="Carrito de compras">
+                    <i class="ph ph-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="inicio" class="hero">
+        <div class="hero-content">
+            <span class="badge">Nueva Colección 2026</span>
+            <h1>Redefine tu <br>Estilo Urbano</h1>
+            <p>Descubre prendas exclusivas diseñadas para destacar. Materiales premium, cortes modernos y actitud en
+                cada detalle.</p>
+            <div class="hero-actions">
+                <a href="#coleccion" class="btn btn-primary">Ver Colección</a>
+                <a href="#nosotros" class="btn btn-secondary">Conocer Más</a>
+            </div>
+        </div>
+        <div class="hero-image-container">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1000&q=80"
+                alt="Modelo vistiendo moda de Aura" class="hero-image">
+        </div>
+    </header>
+
+    <!-- Colección (Productos) -->
+    <section id="coleccion" class="collection">
+        <div class="section-header">
+            <h2>Nuestra Colección</h2>
+            <p>Las piezas más deseadas de esta temporada</p>
+        </div>
+
+        <div class="product-grid">
+            <!-- Producto 1 -->
+            <article class="product-card">
+                <div class="product-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=600&q=80"
+                        alt="Chaqueta de Cuero Classic" class="product-img">
+                    <button class="add-to-cart-btn" aria-label="Añadir Chaqueta al carrito">
+                        <i class="ph ph-plus"></i> Añadir
+                    </button>
+                </div>
+                <div class="product-info">
+                    <span class="category">Abrigos</span>
+                    <h3>Chaqueta de Cuero Classic</h3>
+                    <span class="price">$120.00</span>
+                </div>
+            </article>
+
+            <!-- Producto 2 -->
+            <article class="product-card">
+                <div class="product-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80"
+                        alt="Camiseta Essential Blanca" class="product-img">
+                    <button class="add-to-cart-btn" aria-label="Añadir Camiseta al carrito">
+                        <i class="ph ph-plus"></i> Añadir
+                    </button>
+                </div>
+                <div class="product-info">
+                    <span class="category">Básicos</span>
+                    <h3>Camiseta Essential Blanca</h3>
+                    <span class="price">$35.00</span>
+                </div>
+            </article>
+
+            <!-- Producto 3 -->
+            <article class="product-card">
+                <div class="product-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=600&q=80"
+                        alt="Jeans Denim Relaxed" class="product-img">
+                    <button class="add-to-cart-btn" aria-label="Añadir Jeans al carrito">
+                        <i class="ph ph-plus"></i> Añadir
+                    </button>
+                </div>
+                <div class="product-info">
+                    <span class="category">Pantalones</span>
+                    <h3>Jeans Denim Relaxed</h3>
+                    <span class="price">$85.00</span>
+                </div>
+            </article>
+
+            <!-- Producto 4 -->
+            <article class="product-card">
+                <div class="product-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80"
+                        alt="Zapatillas Urban Pro" class="product-img">
+                    <button class="add-to-cart-btn" aria-label="Añadir Zapatillas al carrito">
+                        <i class="ph ph-plus"></i> Añadir
+                    </button>
+                </div>
+                <div class="product-info">
+                    <span class="category">Calzado</span>
+                    <h3>Zapatillas Urban Pro</h3>
+                    <span class="price">$110.00</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2>AURA.</h2>
+                <p>Moda premium diseñada para quienes buscan marcar la diferencia. Calidad y diseño sin compromisos.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Enlaces</h3>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#coleccion">Colección</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h3>Síguenos</h3>
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="ph ph-twitter-logo"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AURA. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Notificación Toast -->
+    <div id="toast" class="toast">
+        <i class="ph-fill ph-check-circle"></i>
+        <span>Producto añadido al carrito</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

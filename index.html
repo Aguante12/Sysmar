@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> ClothesEM | Moda para toda la familia</title>
+    <meta name="description"
+        content="Colección exclusiva de moda para toda la familia. Elegancia y calidad premium en cada prenda.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Outfit & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <!-- Phosphor Icons (para el carrito) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+
+<body>
+
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">ClothesEM</a>
+            <ul class="nav-links">
+                <li><a href="#inicio" class="active">Inicio</a></li>
+                <li><a href="#coleccion">Colección</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button class="icon-btn cart-btn" aria-label="Carrito de compras">
+                    <i class="ph ph-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="inicio" class="hero">
+        <div class="hero-content">
+            <span class="badge">Nueva Colección 2026</span>
+            <h1>Elegancia para <br>Cada Momento</h1>
+            <p>Moda exclusiva para toda la familia. Descubre prendas diseñadas con la máxima calidad y un estilo
+                atemporal.</p>
+            <div class="hero-actions">
+                <a href="#coleccion" class="btn btn-primary">Ver Colección</a>
+                <a href="#nosotros" class="btn btn-secondary">Conocer Más</a>
+            </div>
+        </div>
+        <div class="hero-image-container">
+            <img src="assets/hero_eliana_magali_1778608299628.png" alt="Moda Eliana Magali" class="hero-image">
+        </div>
+    </header>
+
+    <!-- Colección (Productos) -->
+    <section id="coleccion" class="collection">
+        <div class="section-header">
+            <h2>Nuestra Colección</h2>
+            <p>Las piezas más deseadas de esta temporada</p>
+        </div>
+
+        <div class="product-grid">
+            <!-- Producto 1 -->
+            <article class="product-card" data-id="1" data-name="Traje de Lino Premium" data-price="45000">
+                <div class="product-img-wrapper">
+                    <img src="assets/product_suit_men_1778608333094.png" alt="Traje de Lino Premium"
+                        class="product-img">
+                    <button class="add-to-cart-btn">
+                        <i class="ph ph-plus"></i> Añadir
+                    </button>
+                </div>
+                <div class="product-info">
+                    <span class="category">Hombres</span>
+                    <h3>Traje de Lino Premium</h3>
+                    <span class="price">$45.000</span>
+                </div>
+            </article>
+
+            <!-- Producto 2 -->
+            <article class="product-card" data-id="2" data-name="Blusa de Seda Champagne" data-price="28000">
+                <div class="product-img-wrapper">
+                    <img src="assets/product_blouse_women_1778608445307.png" alt="Blusa de Seda Champagne"
+                        class="product-img">
+                    <button class="add-to-cart-btn">
+                        <i class="ph ph-plus"></i> Añadir
+                    </button>
+                </div>
+                <div class="product-info">
+                    <span class="category">Mujeres</span>
+                    <h3>Blusa de Seda Champagne</h3>
+                    <span class="price">$28.000</span>
+                </div>
+            </article>
+
+            <!-- Producto 3 -->
+            <article class="product-card" data-id="3" data-name="Conjunto Kids Elegance" data-price="15000">
+                <div class="product-img-wrapper">
+                    <img src="assets/product_kids_outfit_1778608465699.png" alt="Conjunto Kids Elegance"
+                        class="product-img">
+                    <button class="add-to-cart-btn">
+                        <i class="ph ph-plus"></i> Añadir
+                    </button>
+                </div>
+                <div class="product-info">
+                    <span class="category">Niños</span>
+                    <h3>Conjunto Kids Elegance</h3>
+                    <span class="price">$15.000</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Nosotros -->
+    <section id="nosotros" class="about-us">
+        <div class="about-container">
+            <div class="about-image">
+                <img src="assets/about_us.png" alt="Boutique Eliana Magali">
+            </div>
+            <div class="about-text">
+                <span class="badge">Nuestra Esencia</span>
+                <h2>Moda con Alma de Familia</h2>
+                <p>En <strong>CLOTHES EM</strong>, creemos que la moda es más que solo prendas; es una forma de
+                    expresión y unión familiar. Nacimos con el sueño de ofrecer piezas exclusivas que combinen la
+                    elegancia clásica con la comodidad necesaria para el día a día.</p>
+                <p>Nuestra misión es vestir a cada miembro de tu familia con la misma dedicación y calidad que
+                    elegiríamos para la nuestra. Cada textura y diseño es seleccionado cuidadosamente para asegurar que
+                    te sientas especial en cada ocasión.</p>
+
+                <div class="about-features">
+                    <div class="feature">
+                        <i class="ph ph-medal"></i>
+                        <span>Calidad Premium</span>
+                    </div>
+                    <div class="feature">
+                        <i class="ph ph-heart"></i>
+                        <span>Pasión por el Detalle</span>
+                    </div>
+                    <div class="feature">
+                        <i class="ph ph-truck"></i>
+                        <span>Envíos Seguros</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2>ClothesEM</h2>
+                <p>Moda premium diseñada para quienes buscan la elegancia en cada detalle. Calidad superior para toda la
+                    familia.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Enlaces</h3>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#coleccion">Colección</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h3>Síguenos</h3>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/clothes_e.m/" target="_blank" aria-label="Instagram"><i
+                            class="ph ph-instagram-logo"></i></a>
+                    <a href="https://wa.me/3464590442" target="_blank" aria-label="WhatsApp"><i
+                            class="ph ph-whatsapp-logo"></i></a>
+                </div>
+
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CLOTHES EM. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Carrito Drawer -->
+    <div id="cart-drawer" class="cart-drawer">
+        <div class="cart-header">
+            <h3>Tu Pedido</h3>
+            <button id="close-cart" class="close-btn"><i class="ph ph-x"></i></button>
+        </div>
+        <div class="cart-items">
+            <!-- Items se cargan por JS -->
+            <div class="empty-cart">Tu carrito está vacío</div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="total-price">$0.00</span>
+            </div>
+            <button id="confirm-order" class="btn btn-primary checkout-btn">Confirmar y Enviar a WhatsApp</button>
+        </div>
+    </div>
+    <div id="cart-overlay" class="cart-overlay"></div>
+
+    <!-- Notificación Toast -->
+    <div id="toast" class="toast">
+        <i class="ph-fill ph-check-circle"></i>
+        <span>Producto añadido al carrito</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
